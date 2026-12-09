@@ -12,10 +12,11 @@ window.LK3D_CONFIG = {
       "nome": "Miniaturas pintadas à mão",
       "categoria": "Miniaturas",
       "imagens": [
+        "/assets/portfolio/miniaturas-capa.webp",
         "/assets/portfolio/miniaturas-colecao.webp",
         "/assets/portfolio/freud.webp"
       ],
-      "descricao": "Miniaturas impressas em 3D e finalizadas à mão. Veja a coleção de figuras e, na segunda imagem, o nosso Sigmund Freud com base identificada.",
+      "descricao": "Miniaturas impressas em 3D e finalizadas à mão. Veja as cinco figuras da coleção e a foto individual do nosso Sigmund Freud, com base identificada.",
       "material": "Filamento para impressão 3D",
       "personalizacao": "Tema, tamanho e nome na base, conforme o projeto",
       "acabamento": "Pintura manual",
