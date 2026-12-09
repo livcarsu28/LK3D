@@ -8,11 +8,65 @@ window.LK3D_CONFIG = {
   video: "",
   videoPoster: "",
   projects: [
-    { nome: "Vaso espiral", categoria: "Decoração", imagens: ["/assets/catalogo/vaso.webp"], descricao: "Volumes e curvas para compor uma peça de decoração sob medida.", material: "Filamento a definir", personalizacao: "Altura, cor e desenho das curvas", acabamento: "Textura de impressão aparente", conceito: true },
-    { nome: "Suporte de mesa", categoria: "Peças funcionais", imagens: ["/assets/catalogo/suporte.webp"], descricao: "Uma proposta de apoio para o celular na mesa de trabalho.", material: "Filamento a definir", personalizacao: "Dimensões e ângulo de apoio", acabamento: "Bordas ajustadas", conceito: true },
-    { nome: "Miniatura de astronauta", categoria: "Miniaturas", imagens: ["/assets/catalogo/miniatura.webp"], descricao: "Personagem colecionável com volume e detalhes de pintura.", material: "Material a definir", personalizacao: "Escala, cores e detalhes", acabamento: "Pintura personalizada", conceito: true },
-    { nome: "Chaveiros de marca", categoria: "Corporativos", imagens: ["/assets/catalogo/chaveiros.webp"], descricao: "Um brinde compacto que leva a identidade visual da sua empresa.", material: "Filamento e argola metálica", personalizacao: "Formato, logotipo e cores", acabamento: "Montagem da argola", conceito: true },
-    { nome: "Organizador personalizado", categoria: "Personalizados", imagens: ["/assets/catalogo/organizador.webp"], descricao: "Organização com um formato que combina com o seu espaço.", material: "Filamento a definir", personalizacao: "Capacidade, cor e textura", acabamento: "Revisão das superfícies", conceito: true },
-    { nome: "Encaixe articulado", categoria: "Projetos especiais", imagens: ["/assets/catalogo/encaixe.webp"], descricao: "Um estudo de peça articulada para avaliar movimento e encaixe.", material: "Definido conforme o uso", personalizacao: "Geometria, tolerância e dimensões", acabamento: "Ajuste dos encaixes", conceito: true }
+    {
+      "nome": "Miniaturas pintadas à mão",
+      "categoria": "Miniaturas",
+      "imagens": [
+        "/assets/portfolio/freud.webp"
+      ],
+      "descricao": "Miniaturas impressas em 3D e finalizadas à mão. A peça da foto é o nosso Sigmund Freud, com base identificada.",
+      "material": "Filamento para impressão 3D",
+      "personalizacao": "Tema, tamanho e nome na base, conforme o projeto",
+      "acabamento": "Pintura manual",
+      "conceito": false
+    },
+    {
+      "nome": "Chaveiros personalizados",
+      "categoria": "Corporativos",
+      "imagens": [
+        "/assets/portfolio/chaveiros.svg"
+      ],
+      "descricao": "Chaveiros feitos sob encomenda para equipes, empresas, eventos e lembrancinhas. A ilustração representa o tipo de peça, não um pedido específico.",
+      "material": "Filamento para impressão 3D e argola metálica",
+      "personalizacao": "Nome, logo, formato e cores",
+      "acabamento": "Detalhes pintados à mão, quando combinados",
+      "conceito": false
+    },
+    {
+      "nome": "Cortadores e carimbos personalizados",
+      "categoria": "Personalizados",
+      "imagens": [
+        "/assets/portfolio/cortadores.svg"
+      ],
+      "descricao": "Modelamos forminhas e carimbos a partir de um desenho ou tema. A ilustração mostra o tipo de peça; o formato é definido com você.",
+      "material": "Material definido conforme o uso",
+      "personalizacao": "Contorno, desenho e medidas",
+      "acabamento": "Cortador e carimbo separados, conforme o projeto",
+      "conceito": false
+    },
+    {
+      "nome": "Lembrancinhas Fazendinha",
+      "categoria": "Personalizados",
+      "imagens": [
+        "/assets/portfolio/fazenda.webp"
+      ],
+      "descricao": "Kit infantil com moldes de animais da fazenda e massinha de modelar, pensado para lembrancinhas. A imagem é ilustrativa.",
+      "material": "Moldes impressos em 3D e massinha de modelar",
+      "personalizacao": "Combinação de animais e quantidade de kits",
+      "acabamento": "Embalagem individual",
+      "conceito": false
+    },
+    {
+      "nome": "Kit de pintura Fazendinha",
+      "categoria": "Personalizados",
+      "imagens": [
+        "/assets/portfolio/pintura.webp"
+      ],
+      "descricao": "Animais da fazenda para pintar, com tinta guache e pincel. A imagem mostra uma prévia dos modelos 3D.",
+      "material": "Peças impressas em 3D, tinta guache e pincel",
+      "personalizacao": "Consulte as opções de animais e quantidades",
+      "acabamento": "Peças brancas, prontas para pintar",
+      "conceito": false
+    }
   ]
 };
