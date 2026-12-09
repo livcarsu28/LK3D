@@ -2,8 +2,8 @@
    Use DDI + DDD + número, somente dígitos, em whatsapp.
    Para publicar uma peça real, atualize os textos e marque conceito como false. */
 window.LK3D_CONFIG = {
-  whatsapp: "",
-  instagram: "",
+  whatsapp: "5515998431355",
+  instagram: "https://ig.me/m/lk3d.studio",
   email: "",
   video: "",
   videoPoster: "",
