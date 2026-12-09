@@ -10,3 +10,6 @@ permalink: /studio.css
 {{ compiled | replace: '/assets/', assets }}
 {% endif %}
 {% endfor %}
+
+/* Mantém as cinco figuras visíveis na capa, sem recortar as laterais. */
+.lk-project img[src$="/miniaturas-colecao.webp"]{display:block;width:100%;height:80%;object-fit:contain;object-position:center center;}
